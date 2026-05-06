@@ -15,7 +15,7 @@
 	url = https://github.com/Tencent/rapidjson.git
 [submodule "third_party/waypp"]
 	path = third_party/waypp
-	url = https://github.com/bcatrysse/waypp.git
+	url = https://github.com/tomasz-karczewski-red/waypp.git
 	branch = simpleshell_from_0af773d
 [submodule "third_party/tomlplusplus"]
 	path = third_party/tomlplusplus
